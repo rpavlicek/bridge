@@ -1,0 +1,159 @@
+# Pavlicek System — Mnemonic Cheat Sheet
+
+A focused study guide to unusual (`•`) and easily misremembered auctions in [pav-full.md](pav-full.md), organized by bidding area and distilled into unifying patterns. Item numbers (`#32`, `#38`, etc.) match [pav-full.md](pav-full.md). Throughout, "system on" covers natural `1N` openings and overcalls (`#571`, `#651`), plus `2N` openings, `2♣ – 2N` rebids, and natural `2N` overcalls (`#651`, `#721`, `#762`).
+
+---
+
+## 1. Smolen (Stayman 3M Rebids & 3N Follow-Ups)
+
+**References:** `#32`–`#33`, `#38`–`#41` (contrast `#34`–`#35`, `#37`, `#91`)
+
+### Memory Strategy: "Bid the 4 to Right-Side the 5"
+
+1. **Trigger:** After `1N – 2♣ – 2♦` (`#32`) or `2N – 3♣ – 3♦` (`#33`), opener has denied a 4-card major.
+2. **Bid the 4-card major at the 3-level (GF):**
+   - `3♥` (`•`) = **4♥ and 5+♠** (`4+♥` over `2N`)
+   - `3♠` (`•`) = **4♠ and 5+♥**
+3. **Why:** Hides the 5-card suit so the strong `1N`/`2N` hand declares `3N` (with 2-card support) or `4` of your 5-card major (with 3-card support).
+
+### Overarching Pattern After `3N`: "Transfer Below, or Free Minor = 3 Cards (ST)"
+
+When opener responds `3N` to deny 3-card support for your 5-card major, every 4-level continuation follows one positional rule:
+
+1. **One step below the major = Texas-style transfer to play in `4M`:**
+   - `4♦` → `4♥` (after `3♠`, or after `2N ... 3♥` to show **5-5 majors**)
+   - `4♥` → `4♠` (after `3♥`)
+2. **Any remaining free 4-level minor = `3 cards, ST`** (slam try):
+   - `4♣` is never a transfer, so `4♣` is always `3 cards, ST`.
+   - `4♦` is free in `1N – 2♣ – 2♦ – 3♥ – 3N` (`#38`), because `1N – 3♦` (`#91`) handles 5-5 majors directly.
+   - **One-sided `2N` outlier (`#40`):** `2N – 3♣ – 3♦ – 3♥ – 3N – 4♦` takes over the `5-5` majors transfer slot (since `2N – 3♦` is Jacoby), a path-dependent exception with no mirror over `1N` or after `3♠`.
+
+### At-a-Glance Summary (`#32`, `#33`, `#38`–`#41`)
+
+| Opening + Stayman | Smolen Bid | Shows | After Opener's `3N`: `4♣` | `4♦` | `4♥` |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `1N – 2♣ – 2♦` (`#32`, `#38`) | `3♥` | 5+♠, 4♥, GF | 3 cards, ST | **3 cards, ST** | transfer to `4♠` |
+| `1N – 2♣ – 2♦` (`#32`, `#39`) | `3♠` | 5+♥, 4♠, GF | 3 cards, ST | transfer to `4♥` | — |
+| `2N – 3♣ – 3♦` (`#33`, `#40`) | `3♥` | 5+♠, 4+♥, GF | 3 cards, ST | **transfer to `4♥` (5-5)** | transfer to `4♠` |
+| `2N – 3♣ – 3♦` (`#33`, `#41`) | `3♠` | 5+♥, 4♠, GF | 3 cards, ST | transfer to `4♥` | — |
+
+### Watch-Outs (Not Smolen)
+
+- **Opener already showed a major (`2♥`/`3♥`/`3♠`):** Bidding the *other* major at the 3/4 level (`1N – 2♣ – 2♥ – 3♠` `#34`, `2N – 3♣ – 3♥ – 3♠` `#35`, `2N – 3♣ – 3♠ – 4♥` `#37`) is **not** Smolen; it artificially agrees opener's major as a slam try (`• agrees ♥/♠, ST`).
+- **One-sided `2♠` checkback (`#34`):** `1N – 2♣ – 2♥ – 2♠` (`•`) asks about 4 spades (`F`) because `2♥` may hold both majors (`#31`). There is no mirror bid after `1N – 2♣ – 2♠` (which denies 4 hearts), and no 3-level checkback after `2N – 3♣ – 3♥` (`#35`, where `3N` signs off with 4 spades and `3♠` agrees hearts).
+
+---
+
+## 2. Minor Suit Stayman (MSS)
+
+**References:** `#71`–`#78` (applies over both `1N` and `2N`, opening or natural overcall)
+
+### Memory Strategy: "Spades Ask Minors; Majors Show Shortness or 5-5 Slam"
+
+1. **Entry (`#71`, `#76`):** Cheapest spade bid (`1N – 2♠`, I+; `2N – 3♠`, GF) shows **5-4+ in the minors** (`4-4` allowed with slam interest).
+2. **Opener's `1N` Min/Max Split (`#71`):**
+   - **Minimum (`NF`):** stays below `3♥` → `2N` / `3♣` / `3♦`.
+   - **Maximum:** bids `3♥` or higher → `3♥`/`3♠` (strength in suit, GF), `3N` (max, NF), `4♣`/`4♦` (max, pure values, GF).
+3. **Opener's `2N` Compression (`#76`):** No room for min/max, so `3N` = no fit/wrong values; `4♣`/`4♦` = that minor fit; **`4♥` (`•`) = no 4-card fit, good values**.
+4. **Responder's Major Rebids Follow One Rule:**
+   - **After `2N`, `3♣`, or `3♥` (`#72`–`#74`):** `3♥`/`3♠` = **shortness** (`GF`, or `ST` after `3♥`). **One-sided paths:** `1N – 2♠ – 3♥ – 3♠` (`#74`) relies on `3♠` fitting between `3♥` and `3N` (no lower `3♥` shortness slot exists if opener bids `3♠`), and `4♥` after `3♥` (`#74`) is a natural 3-card suggestion to play (`NF`).
+   - **After `3N` or `4♣` (`#75`, `#77`, `#78`):** **`4♥` (`•`) = at least 5-5 minors, ST** ("Hearts = Huge 5-5 minors"), while `4♣`/`4♦` = `5+ cards, ST`. After `2N – 3♠ – 4♣` (`#78`), `4♦` fits below `4♥` as `5+♦, ST` (a one-sided room advantage of opener holding clubs rather than diamonds).
+
+### Opener's Responses (`#71`, `#76`)
+
+| Auction | `2N` | `3♣` / `3♦` | `3♥` / `3♠` | `3N` | `4♣` / `4♦` | `4♥` |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `1N – 2♠` (`#71`) | min, NF | min, NF | strength in suit, GF | max, NF | max, pure values, GF | — |
+| `2N – 3♠` (`#76`) | — | — | — | no fit or wrong values | that minor fit | `•` no 4-card fit, good values |
+
+### Responder's Follow-Ups (`#72`–`#75`, `#77`–`#78`)
+
+| Opener Rebid | Minor Bid (`3♣`/`3♦` or `4♣`/`4♦`) | Major Bid (`3♥`/`3♠`) | `3N` | `4♥` | `5♣` |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `1N – 2♠ – 2N` (`#72`) | `3♣`/`3♦`: 5+, NF; `4♣`/`4♦`: 5+, ST | `3♥`/`3♠`: shortness, GF | sign-off | — | — |
+| `1N – 2♠ – 3♣` (`#73`) | `3♦`: 5+, GF; `4♣`: 5-5+, I | `3♥`/`3♠`: shortness, GF | choice of game, NF | — | — |
+| `1N – 2♠ – 3♥` (`#74`) | `4♣`/`4♦`: 5+, F (may be orig. I) | `3♠`: shortness, ST | sign-off | 3♥, suggest to play, NF | — |
+| `1N – 2♠ – 3N` (`#75`) | `4♣`/`4♦`: 5+, ST | — | — | `•` 5-5+ minors, ST | — |
+| `2N – 3♠ – 3N` (`#77`) | `4♣`/`4♦`: 5+, ST | — | — | `•` 5-5+ minors, ST | — |
+| `2N – 3♠ – 4♣` (`#78`) | `4♦`: 5+♦, ST | — | — | `•` 5-5+ minors, ST | slam remote, NF |
+
+---
+
+## 3. Shape Bids Over 1N (`3♦` Majors & `3♥`/`3♠` Splinters)
+
+**References:** `#91`–`#94`, `#101`–`#106` (specific to `1N` opening or natural `1N` overcall; off over `2N`, where `3♦`/`3♥` are Jacoby and `3♠` is MSS)
+
+### The `3♦`–`3♥`–`3♠` Shape Ladder (`#21`)
+
+- `1N – 3♦` (`•`) = **5-5+ majors, GF** (`#91`)
+- `1N – 3♥` (`•`) = **Splinter** (short ♥, `4-4-4-1` or `5-4-4-0`), **ST** (`#101`)
+- `1N – 3♠` (`•`) = **Splinter** (short ♠, `4-4-4-1` or `5-4-4-0`), **ST** (`#102`)
+
+### Shared Patterns Across Both `3♦` and `3♥`/`3♠`
+
+1. **Opener's `3N` = Bad Fit / Minor-Heavy (`NF`):** Over `3♦` (`#91`) it shows extreme minor strength; over `3♥`/`3♠` (`#101`, `#102`) it shows no fit or wrong values.
+2. **After `3N`, `4♣`/`4♦` = Minor Slam-Interest Hand:** Over `3♦ – 3N` (`#93`), `4♣`/`4♦` = shortness, ST; over `3♥ – 3N` (`#104`), `4♣`/`4♦` = 5 cards.
+3. **If Doubled (`X`, `#94`, `#106`):** `Pass` = negative (no ♦ control over `3♦`; no 4+ fit and doubts about `3N` over `3♥`); **`Rdbl` = strong length wanting to play in the doubled suit** (`5+` ♦ over `3♦`; `4+` ♥ over `3♥`); all other bids unchanged.
+
+### `3♦` (5-5+ Majors) Specifics (`#91`–`#94`)
+
+- **Opener's Major Fits (`#91`):** `3♥`/`3♠` = better fit (normal); **`4♥`/`4♠` (`•`) = great fit, both minor aces**.
+- **One-sided `3♥ – 3♠` outlier (`#92`):** After `1N – 3♦ – 3♥`, **`3♠` (`•`) = two singletons, ST** (`6-5-1-1` or `5-6-1-1`). Because `3♠` sits between `3♥` and `3N`, this bid exists strictly on the `3♥` path—no `1N – 3♦ – 3♠` follow-up table is defined because no step remains below `3N`. Other `3♥` rebids: `3N` = honors in short suits, NF; `4♣`/`4♦` = shortness, ST; `4♥` = sign-off.
+- **After `1N – 3♦ – 3N` (`#93`):** `4♣`/`4♦` = shortness, ST; `4♥` = no slam interest, NF, **correctable**; `4♠` = sign-off.
+
+### `3♥`/`3♠` (3-Suited Splinters) Specifics (`#101`–`#106`)
+
+- **Asymmetric Opener Fit Bids (`#101`, `#102`):** Over `3♥` (`#101`), `3♠`/`4♣`/`4♦` are fit-showing below `4♥`. Over `3♠` (`#102`), `3♠` removes the 3-level fit step, so `4♣`/`4♦` are fit-showing while hearts split asymmetrically into **`4♥` = discouraging slam** vs **`4♠` = good hand** (a one-sided cue step freed because responder is short in spades).
+- **One-sided `1N – 3♥ – 3♠` (`#103`):** `3N` = blank honor, NF; `4♣`/`4♦` = control; **`4♥` = void**; `4♠` = minimal ST (NF). This sequence has no `1N – 3♠` mirror because `3♠` is unavailable below `3N` over `1N – 3♠`.
+- **After `1N – 3♥ – 3N` (`#104`):** `4♣`/`4♦` = 5 cards; **`4♥` = super Gerber**; `4♠` = 5 spades, NF.
+- **After `1N – 3♥ – 4♣` (`#105`):** `4♦`/`4♠` = control; **`4♥` = super Gerber**; `5♣` = minimal ST (NF). (`#104`–`#105` are given for the `3♥` splinter path in `pav-full.md`.)
+
+---
+
+## 4. One Notrump Forcing (`1♥`/`1♠ – 1N`)
+
+**References:** `#231`–`#244` (plus passed-hand limit in `3.17` and Super Gerber rule `#852.1`)
+
+### Scope (1-Liner)
+
+`1♥/1♠ – 1N` shows **6–14 HCP** (rarely less with a fit, denies 4 spades over `1♥`), forcing for 1 round by an unpassed hand; by a passed hand it is limited and opener passes with 12 or less (`3.17`).
+
+### Overarching Patterns
+
+1. **The `1♥ – 1N` Free-Spade Rule (`2♠`/`3♠` `•`):** Because `1♥ – 1N` denies 4 spades, responder repeatedly uses a non-jump or cheap spade rebid artificially:
+   - **After `1♥ – 1N – 2♣` (`#233`):** `2♠` (`•`) = `11+`, agrees clubs.
+   - **After `1♥ – 1N – 3♣` (`#242`):** `3♠` (`•`) = `11+`, club raise (mirrors `2♠` over `2♣`).
+   - **After `1♥ – 1N – 2♥` (`#236`):** `2♠*` (`•`) = `8+`, at least `5-5` minors, `F` (limit bidding follows).
+   - **After `1♥ – 1N – 2N` (`#238`) or `3♥` (`#240`):** `3♠` (`•`) = at least `5-5` minors, `GF`.
+2. **Responder's Value Jumps — Never Splinters (`#233`–`#236`, `#238`, `#242`–`#243`):**
+   - Responder's jump shifts (`•`) **always show values (`13+` over min, `11+` over extras) and fit**, never shortness, and count as shown suits for Super Gerber (`#852.1`).
+   - **Which suit they raise:** jumps **below `3N`** raise opener's **second suit** (`3♦`/`3♠` over `2♣` `#233`, `3♥` over `2♦` `#234`); jumps **above `3N`** (`4♦` over `2♣` `#233`, `4♣`/`4♥` over `2♦` `#234`) or **over `2♥`/`2N`/`3m`** raise opener's **first major** (`#235`–`#238`, `#242`–`#243`).
+
+### Opener's Rebids (`#231`–`#232`) — Standard vs. Asymmetric
+
+- **Standard:** `2♣`/`2♦` (or `2♥` over `1♠`) = `13–18` NF; `2M` = `13–15`, `6+M` NF; `2N`/`3M` = `16–18` I; `3m` (or `3♥` over `1♠`) = `19+`, `4+` (rare 3) GF; `3N` = `19+` NF; `4♣`/`4♦` (`•`) = `19+` splinter, `6+M`; `4M` = `19+`, `6+M`.
+- **Asymmetric `1♥ – 1N – 2♠` (`#231`):** Not a plain reverse—shows **`17+` with `6+` hearts OR `19+`**, `F` (whereas `1♠ – 1N – 3♥` `#232` is `19+, 4+♥, GF`). Also `1♥ – 1N – 3♠` (`#231`) = `4+♠, 6+♥, GF`.
+- **One-sided `1♠ – 1N – 4♥` (`#232`):** Shows **`16–18`, at least `5-5` majors, NF** (has no `1♥` mirror since `1♥ – 1N` denies 4 spades).
+
+### Responder After Opener's Minimum (`#233`–`#236`)
+
+- **Standard baseline:** `2M` preference = `6–10` w/2 or `4–7` w/`3+`, NF; `2N` = `11–12` I; `3N` = `13–14` NF; `3M` = `11–12`, `3M` I; `4M` = `13+`, `3M` NF; new nonjump suit (`2♦`/`2♥`/`3♣`/`3♦`) = `6–10`, `6+` (`5+♥` in `#234`), NF.
+- **Minor vs. `2♥` asymmetry:**
+  - `1♥ – 1N – 2♣ – 3♣` (`#233`) = `10–12, 5+` (rare 4), **NF**, whereas `1♠ – 1N – 2♦ – 3♦` (`#234`) = `10–12, 5+` (rare 4), **I** (`4m` is `10–12, 6+`, I in both).
+  - After `1♠ – 1N – 2♥` (`#235`): `3♥` = `9–11, 4+♥` I; `4♥` = `12+, 4+♥` NF.
+  - After `1♥ – 1N – 2♥` (`#236`, 6+♥): `3♥` = `11–12`, **2 hearts** I; `4♥` = `13+` w/2♥ or `11+` w/`3+`; `3♠`/`4♣`/`4♦` (`•`) = `13+` heart raise, values, GF; `2♠*` (`•`) = `8+`, `5-5+` minors, F.
+
+### Responder After Opener Shows Extras (`#237`–`#244`)
+
+| Opener Rebid | Wait / Weak Suit | Value / Fit Jumps (`•`) | One-Sided Outliers & Notes |
+| :--- | :--- | :--- | :--- |
+| `1♥ – 1N – 2♠` (`#237`) | `2N` = weak/waiting, `F`; `3♣`/`3♦` = `6+`, `F`; `4♥` = `8–10`, NF | `4♣`/`4♦` = `11+`, ♥ raise, values | `3♥`/`3♠` = `10+`, 3 cards, GF; `3N` = `10–12`, NF |
+| `1♥ – 1N – 2N` (`#238`) | `3♣`/`3♦` = weak, `6+`, NF; `3♥` = weak sign-off | Jump suit = `11+`, ♥ raise, values | `3♠` (`•`) = `5-5+` minors, GF (one-sided `1♥` slot) |
+| `1♠ – 1N – 2N` (`#239`) | `3♣`/`3♦` = weak, `6+`, NF; `3♠` = weak sign-off | Jump suit = `11+`, ♠ raise, values | `3♥` = `5+` hearts, `F` (no `5-5` minors slot) |
+| `1♥ – 1N – 3♥` (`#240`) | `4♣`/`4♦` = `6+`, `F` | — | `3♠` (`•`) = `5-5+` minors, GF (one-sided `1♥` slot) |
+| `1♠ – 1N – 3♠` (`#241`) | `4♣`/`4♦` = `6+`, `F` | — | `4♥` = `6+` hearts, NF (`3♠` leaves no `5-5` minors slot) |
+| `1♥ – 1N – 3♣` (`#242`) | `3♥` = weak/waiting, `2+♥`; `4♥` = `11–12`, `3♥` | `4♦` = `11+`, ♥ raise, values | `3♠` (`•`) = `11+`, ♣ raise; `3♦` = `5+♦`; `4♣` = `6–10, 4+♣` |
+| `1♠ – 1N – 3♦` (`#243`) | `3♠` = weak/waiting, `2+♠`; `4♠` = `11–12`, `3♠` | `4♥` = `11+`, ♠ raise, values | `3♥` = `5+♥`; `4♣` = `6+♣`; `4♦` = `4+♦` |
+| `1♠ – 1N – 3♥` (`#244`) | `3♠` = weak/waiting, `2+♠`; `4♠` = `11–12`, `3♠` | — | `4♣`/`4♦` = `6+`, `F`; `4♥` = `4+♥` (rare 3) |
+
+
