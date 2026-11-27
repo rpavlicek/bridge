@@ -206,3 +206,73 @@ When opener responds `3N` to deny 3-card support for your 5-card major, every 4-
 | `3N - (4♥) - ?` (`#567`) | `Pass*` = nondescript; `Dbl` = penalty | `4♠` (`Cheapest suit`) = 1 ace; `4N` (`Cheapest NT`) = 2 aces, F; `5N` jump = 3 aces, F | `5♣`/`5♦` (`Other suit`) = natural, NF |
 | `3N - (4♣) - ?` *(inferred from `#567`)* | `Pass*` = nondescript; `Dbl` = penalty | `4♦` = 1 ace; `4N` = 2 aces, F; `5N` = 3 aces, F | `4♥`/`4♠`/`5♦` = natural, NF |
 | `3N - (4♦) - ?` *(inferred from `#567`)* | `Pass*` = nondescript; `Dbl` = penalty | `4♥` = 1 ace; `4N` = 2 aces, F; `5N` = 3 aces, F | `4♠`/`5♣` = natural, NF |
+
+---
+
+## 6. Super Gerber (`#851`–`#861`)
+
+**References:** `#851`–`#861`, plus `#36`, `#55`–`#58`, `#104`–`#105`, `#201`–`#203`, `#211`–`#213`, `#222`, `#255`, `#257`, `#291`, `#293`–`#294`
+
+### Preface: Why Super Gerber Trips People Up
+
+In Pavlicek System, Super Gerber (`4♥` or `4♠` asking key cards for a minor) replaces `4N` Blackwood whenever `4N` needs to stay natural as a quantitative or sign-off bid. Responding to Super Gerber uses standard RKC steps (`#854`), so the real mental hurdle is **recognition**: spotting at the table that `4♥` or `4♠` is suddenly an artificial key-card ask overriding a natural suit or control-bid—and remembering the **Corollary (`#851`)** that `4N` on that exact same turn is **natural**.
+
+### The 5-Gate Trigger (`#851`)
+
+**"Four of the highest unshown major"** is Super Gerber when **all five** gates hold:
+
+1. **Opening:** We opened `1♣`, `1♦`, `1♥`, `1♠`, `1N`, `2♣`, or `2N` (excludes weak twos, preempts, `3N` opening, and overcalls).
+2. **No weak jump shift:** We did not make a weak jump shift response (`3.12`).
+3. **Uncontested by enemy bids:** No opponent has **bid** (`(X)` is not a bid, so Super Gerber stays on after an enemy double).
+4. **Minor shown:** At least one minor suit has been shown.
+5. **No major fit:** We have not raised or agreed a major suit.
+
+**Key Corollary (`#851`):** Whenever Super Gerber applies, **`4N` is natural** (`1♠ → 2♦ → 3♣ → 4N` = slam invitational, because `4♥` would be Super Gerber).
+
+**Key Minor Suit (`#853`):** Super Gerber always uses a minor key suit in strict priority: (1) **agreed minor** (`♦` if both agreed), else (2) **last shown minor**.
+
+### Which Major Is It? The "Shown Suit" Nuance (`#852` & Addendum)
+
+Normally `4♠` is Super Gerber if `♠` is unshown, and `4♥` is Super Gerber if `♠` was shown and `♥` is unshown. The tricky part is knowing which bids count as **"shown"** (`#852`) and when the **Addendum** flips it:
+
+1. **Four artificial/special bids that DO count as "shown" (`#852`):**
+   - **Value jump after `1N` forcing (`#852.1`):** e.g., `1♠ → 1N → 2♦ → 3♥` (`#234`) counts `♥` as shown.
+   - **Opener's rebid after inverted minor raise (`#852.2`):** e.g., `1♦ → 2♦ → 2♠` (`#271`) counts `♠` as shown even when `2♠` is a stopper—meanwhile responder's stopper/strength rebid (`3♥` in `#272` / `#851`) is **not** in `#852`, leaving `♥` unshown (`1♦ → 2♦ → 2♠ → 3♥ → 3N → 4♥` = Super Gerber!).
+   - **Opener's major rebid after minor-suit Stayman (`#852.3`):** e.g., `1N → 2♠ → 3♥` (`#71`, `#74`) counts `♥` as shown, so `4♥` is natural (`3♥, NF`) and `4♠` is Super Gerber.
+   - **Fit-implying rebid by NT bidder, *except* the last unbid major (`#852.4`):** In `1N → 2♦ → 2♥ → 3♣ → 3♠` (`#55`), `♠` is the last unbid major, so `3♠` does **not** count as shown—keeping `4♠` as Super Gerber (`#55`, `#57`).
+2. **The "Both Majors Shown" Addendum (`#851`):**
+   - If a minor is **raised or agreed**, and **both** majors have been shown (neither raised), **4 of the highest major that did not show five** is Super Gerber.
+   - *Example (`#851`):* `1♠ → 2♣ → 2♥ → 3N → 4♣ → 4♥` (`1♠` showed `5+♠`, `2♥` showed `4+♥`, `♣` is agreed → `4♥` is Super Gerber!).
+
+### Recognition Map Across the System
+
+| Auction Pattern | Which Bid Is Super Gerber? | Key Suit (`#853`) | Why / Trap (`#851`–`#852`) |
+| :--- | :---: | :--- | :--- |
+| `1♣/1♦ → 2N/3N` (`#222`, `#291`) | `4♠` | `♣` / `♦` | Both majors unshown (`4♥` natural ST/slam I) |
+| `1♣ → 1♦ → 1N/2N` (`#203`, `#213`) | `4♠` | `♦` (last shown) | Both majors unshown |
+| `1♣ → 1♥ → 1N/2N` (`#201`, `#211`) | `4♠` | `♣` | `♥` shown; `♠` unshown |
+| `1♦ → 1♠ → 1N/2N` (`#202`, `#212`) | `4♥` | `♦` | `♠` shown; `♥` unshown (`4♠` sign-off) |
+| `1♣ → 2N → 3♥` (`#293`) / `1♥ → 2N → 3♦` (`#294`) | `4♠` | `♣` / `♦` | `♠` unshown (`4♠` overrides spade control-bid) |
+| `1♠ → 2♦ → 2N` (`#255`) | `4♥` | `♦` | `♠` shown; `♥` unshown (`4♥` overrides heart control-bid) |
+| `1♥ → 2♣ → 2♦ → 2N → 3N` (`#257`) | `4♠` | `♦` (last shown) | `♥` shown; `♠` unshown |
+| `1N → 2♦ → 2♥ → 3♣ → 3♠/3♦` (`#55`–`#58`) | `4♠` | `♣` | `3♠` not shown per `#852.4` (last unbid major) |
+| `2N → 3♣ → 3♥ → 4♣` (`#36`) | `4♠` | `♣` | `3♥` shown; `♠` unshown |
+| `1N → 3♥ → 3N` (`#104`) / `1N → 3♥ → 4♣` (`#105`) | **`4♥`** | `♦` (`#104`) / `♣` (`#105`) | Splinter exception: `3♥` promised `4♠` + short `♥`, so `4♥` asks |
+| `1♦ → 2♦ → 2♠ → 3♥ → 3N` (`#851`) | `4♥` | `♦` (agreed) | `2♠` shown (`#852.2`); `3♥` not shown |
+| `1♠ → 2♣ → 2♥ → 3N → 4♣` (`#851` Addendum) | `4♥` | `♣` (agreed) | Both majors shown, `♣` agreed; `♥` did not show 5 |
+
+### Responses, Follow-Ups & Interference (Compressed, `#854`–`#861`)
+
+- **RKC Steps (`#854`):** `Step 1` = `0/3`, `Step 2` = `1/4`, `Step 3` = `2/5`, `Step 4*` = `2/5 + QOEL` (`*`disallowed if Step 3 is the key minor). Asker can sign off in `4N`, `6N`, or `5–7` of any shown suit.
+- **Continuations (`#855`–`#858`):** Asker's `Asking major` = specific king ask (confirms 5 KC + QOEL); `Unshown suit*` = QOEL ask (`*`or agreed/shown suit if responder showed 4/5 KC); `5N` = choice of slam, `F`. Over QOEL/king ask, `Key suit` = denies (`no QOEL` / `no king`), `5N` = `QOEL` w/no king (or king in asking major), `Other suit` = that king.
+- **Over `(X)` (`#859`):** `Pass*` (`•`) = no control in doubled major (asker can `Rdbl` to re-ask); other bids (`•`) = normal steps with control in doubled major.
+- **Over Enemy Bid (`#860`–`#861`):** Below 6 of key suit = **DOPI** (`Dbl` = `0/3`, `Pass` = `1/4`, `Cheapest` = `2/5`, `Next*` = `2/5 + QOEL` unless cheapest is key suit); at/above 6 of key suit = **DEPO** (`Dbl` = `0/2/4`, `Pass` = `1/3/5`).
+
+### System Take: Ambiguities, Gaps & Practical Anchors
+
+1. **The `1N → 3♥` Splinter Exception (`#104`, `#105`) vs. `#851`:** Strictly reading `#851.4` ("shown at least one minor") and `#851` ("highest unshown major"), `1N → 3♥ → 3N` (`#104`) has neither minor explicitly bid yet, and `4♠` is unbid—yet `#104` makes `4♥` Super Gerber (`4♠` = 5♠, NF). Practically, a `3♥` splinter treats short `♥` as unshown, `4♠` as promised (`4-4-4-1`/`5-4-4-0`), and both minors as implied (making `♦` the key suit under `#853` in `#104` and `♣` in `#105`). Note that `pav-full.md` omits the `1N → 3♠ → 3N`/`4♣` tables; by analogy `4♠` would be Super Gerber, though unconfirmed in `#102`–`#105`.
+2. **Inverted-Minor Asymmetry (`#852.2` vs. `#271`–`#272`):** `#852.2` defines *opener's* rebid after an inverted raise as "shown" while omitting *responder's* `3♥`/`2♠`/`3♣` strength/stopper bids (`#272`). That is why `1♦ → 2♦ → 2♠ → 3♥ → 3N → 4♥` (`#851`) uses `4♥` as Super Gerber—if you treat `3♥` as natural (`good 3, F` per `#272`), it still leaves the impression of a shown suit unless you anchor strictly to `#852.2` (opener's rebid counts; responder's does not).
+3. **`1N → 2♦ → 2♥ → 3♣ → 3♦` (`#55`) Key-Suit Tension:** `#852.4` treats a NT bidder's fit-implying rebid as "shown" unless it is the last unbid major. Over `1N → 2♦ → 2♥ → 3♣` (`#55`), opener's `3♦` implies a **club** fit (artificial). If `#852.4` makes `3♦` a "shown minor", `#853.2` ("Last shown minor") could misread `♦` as the key suit over `♣`—whereas logically `♣` (responder's actual minor) is the intended key suit (`#56` uses `4♦` for the same club-fit strength over `2N`).
+4. **MSS (`#75`, `#77`) `4♥` Conflict:** After `1N → 2♠ → 3N` (`#75`) or `2N → 3♠ → 3N` (`#77`), `4♥` (`•`) is explicitly defined as **5-5+ minors, ST**—not Super Gerber—because `2♠`/`3♠` was artificial (so `♠` remains the highest unshown major).
+5. **Mental Shortcut at the Table:** Ask three questions before bidding `4♥`/`4♠` or `4N` in any minor-oriented or 2-over-1/NT-rebid auction: *(a) Did we open normally and avoid a major fit/weak jump shift/enemy bid? (b) Was any minor shown? (c) Which major has never been naturally promised (or lacked 5 if both were shown with a minor fit)?* If yes, that `4M` is Super Gerber—even when it looks like a slam control-bid—and `4N` stays natural.
+
