@@ -1,4 +1,4 @@
-# Pavlicek System — Mnemonic Cheat Sheet
+# Pavlicek System — Mnemonic
 
 A focused study guide to unusual (`•`) and easily misremembered auctions in [pav-full.md](pav-full.md), organized by bidding area and distilled into unifying patterns. Item numbers (`#32`, `#38`, etc.) match [pav-full.md](pav-full.md). Throughout, "system on" covers natural `1N` openings and overcalls (`#571`, `#651`), plus `2N` openings, `2♣ → 2N` rebids, and natural `2N` overcalls (`#651`, `#721`, `#762`).
 
