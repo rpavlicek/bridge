@@ -1,11 +1,7 @@
-// Temporary workspace for migrating research from ai_dev to ia-instructions.
-// Gitignored by *.code-workspace rule. Delete when migration is complete.
 {
     "folders": [
         {
             "path": "."
         }
-
-
     ]
 }
